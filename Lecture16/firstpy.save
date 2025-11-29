@@ -1,0 +1,5 @@
+#!/usr/bin/python3
+import os
+os.system('clear')
+print ("\n\nImported os\n\n")
+

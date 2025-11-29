@@ -1,0 +1,95 @@
+commit c5289e95703327630b4039b0903225bb3ecd9f42
+Author: B294445-2025 <email_not_provided>
+Date:   Wed Oct 8 18:40:39 2025 +0100
+
+    script for Q3 bash
+
+commit 727d0e185a2f0a87c3f19d9cc6df11f37a0a1da7
+Author: B294445-2025 <email_not_provided>
+Date:   Sun Oct 5 14:54:51 2025 +0100
+
+    decided to keep blastoutput2.out
+
+commit 27b9cde14f35c2f6ab37f25c7bc25564161c9a47
+Author: B294445-2025 <email_not_provided>
+Date:   Sun Oct 5 14:53:52 2025 +0100
+
+    Decided to keep myinputfile.tsv
+
+commit e31413ea69e262ffc68f2a99baf21f05ece9a2d4
+Author: B294445-2025 <email_not_provided>
+Date:   Sun Oct 5 14:51:58 2025 +0100
+
+    First attempt at parsing BLAST data
+
+commit af32a5cd9b89e455d5fc2827a36b04f34e1b4c5e
+Author: B294445-2025 <email_not_provided>
+Date:   Sun Oct 5 13:44:29 2025 +0100
+
+    My first awk script,lecture05
+
+commit be6cc1a82c63a4217a9be63cd3f1006457ef0583
+Author: B294445-2025 <email_not_provided>
+Date:   Sat Oct 4 16:23:53 2025 +0100
+
+    Final version of someotherfile.sh shell script prior to merge
+
+commit f584b79cc1d8293e175a6755f75668dcc54b5cc5
+Author: B294445-2025 <email_not_provided>
+Date:   Sat Oct 4 16:04:52 2025 +0100
+
+    Updated
+
+commit f084d170e3dacf0630f866e4e39859651a2a1569
+Author: B294445-2025 <email_not_provided>
+Date:   Sat Oct 4 16:03:00 2025 +0100
+
+    still cool
+
+commit 7bb9969a62ec47fe0e180a3b514c2792ef855dfd
+Author: B294445-2025 <email_not_provided>
+Date:   Sat Oct 4 15:57:56 2025 +0100
+
+    Added my_cool_script
+
+commit 075866bf77b2a3d2adbcd6bf6227b35389800daf
+Author: B294445-2025 <email_not_provided>
+Date:   Sat Oct 4 15:54:32 2025 +0100
+
+    Third version of the someotherfile.sh shell script
+
+commit 9dd6189e16b545c96e5487ef7be55bc2106918fe
+Author: B294445-2025 <email_not_provided>
+Date:   Sat Oct 4 15:28:09 2025 +0100
+
+    Updated version of tar
+
+commit a42aefdc08dcd27bb59a17a1f661f666f3a10f1b
+Author: B294445-2025 <email_not_provided>
+Date:   Sat Oct 4 15:23:32 2025 +0100
+
+    Added the someotherfile.sh shell script
+
+commit 3c205b31f65889d97e95e6a9507393517ed1a7cc
+Author: B294445-2025 <email_not_provided>
+Date:   Sat Oct 4 15:20:22 2025 +0100
+
+    Additional motif files,and updated tar file
+
+commit 305b1fa72238ee000617c731912fb0e69e787c89
+Author: B294445-2025 <email_not_provided>
+Date:   Sat Oct 4 14:59:44 2025 +0100
+
+    Adding initial tar file
+
+commit 9609653c1b2a0321f5cf668c4b3ffb67dbcecea3
+Author: B294445-2025 <email_not_provided>
+Date:   Sat Oct 4 14:57:08 2025 +0100
+
+    CodeFiles all done and tar zipped
+
+commit 6dd96e41c44b5c0b644b9413f4786bb08e3ffe21
+Author: B294445-2025 <email_not_provided>
+Date:   Sat Oct 4 14:52:46 2025 +0100
+
+    First file added

@@ -1,0 +1,8 @@
+Warning: Same mate file "" appears as argument to both -1 and -2
+Warning: Output file '{-1' was specified without -S.  This will not work in future Bowtie 2 versions.  Please use -S instead.
+Extra parameter(s) specified: "fastq/Tco-140_1.fq.gz"
+Note that if <mates> files are specified using -1/-2, a <singles> file cannot
+also be specified.  Please run bowtie separately for mates and singles.
+Error: Encountered internal Bowtie 2 exception (#1)
+Command: /localdisk/home/ubuntu-software/bowtie2-2.5.4/bowtie2-align-s --wrapper basic-0 -x gi/tc3 -1  -2  {-1 fastq/Tco-140_1.fq.gz 
+(ERR): bowtie2-align exited with value 1
